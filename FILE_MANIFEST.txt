@@ -1,0 +1,13 @@
+./CHANGELOG.md
+./README.md
+./RELEASE-NOTES.md
+./RELEASE.md
+./SKILL.md
+./config.yaml
+./data/integration-check.md
+./index.js
+./package.json
+./scripts/auto-integrate.py
+./scripts/check-integration.js
+./setup.py
+./skill_tracker.py
